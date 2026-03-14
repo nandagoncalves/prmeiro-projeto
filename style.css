@@ -1,0 +1,610 @@
+*{margin:0}
+body{margin:0}
+    
+    .border{border:1px solid #000000;
+        width:100px;
+        height: 80px;}
+
+    #hi{background-color:  rgb(112, 255, 243);
+    text-align: center}
+    #H{text-align: left;}
+
+#hhh{background-color: rgb(255, 176, 112);
+    text-align: center} 
+    #He{text-align: left;}  
+    
+    #ii{background-color: rgb(255, 245, 112);
+        text-align: center;} 
+        #Li{text-align: left;}
+    
+    #bb{background-color: rgb(217, 255, 112);
+        text-align: center;} 
+        #Be{text-align: left;}
+
+    #bobo{background-color: rgb(145, 255, 112);
+            text-align: center;} 
+            #Bo{text-align: left;}
+
+     #caca{background-color: rgb(112, 255, 243);
+         text-align: center;} 
+        #C{text-align: left;}
+    
+    #nini{background-color: rgb(112, 255, 243);
+     text-align: center;} 
+     #N{text-align: left;}
+                    
+     #oo{background-color: rgb(112, 255, 243);
+    text-align: center;} 
+     #O{text-align: left;}
+    
+     #fluflu{background-color: rgb(103, 174, 255);
+    text-align: center;} 
+        #F{text-align: left;}
+    
+     #nene{background-color: rgb(255, 176, 125);
+         text-align: center;} 
+        #Ne{text-align: left;}
+       
+     #nana{background-color: rgb(255, 245, 112);
+         text-align: center;} 
+        #Na{text-align: left;}
+
+     #emiemi{background-color: rgb(217, 255, 112);
+            text-align: center;}
+           #Mg{text-align: left;}
+   
+   
+      #lulu{background-color: rgb(126, 124, 99);
+        text-align: center;}
+          #Al{text-align: left;}
+   
+   
+     #sisi{background-color: rgb(145, 255, 112);
+        text-align: center;}
+          #Si{text-align: left;}
+   
+   
+     #fofo{background-color: rgb(112, 255, 243);
+        text-align: center;}
+          #P{text-align: left;}
+      
+      #enen{background-color: rgb(112, 255, 243);
+        text-align: center;}
+          #S{text-align: left;}
+      
+     #popo{background-color: rgb(255, 245, 112);
+        text-align: center;}
+          #K{text-align: left;}
+      
+    #cloclo{background-color: rgb(103, 174, 255);
+         text-align: center;}
+            #Cl{text-align: left;}
+
+     #arar{background-color: rgb(255, 176, 125);
+            text-align: center;} 
+               #Ar{text-align: left;}
+    
+    #cacal{background-color: rgb(217, 255, 112);
+        text-align: center;}
+        #Ca{text-align: left;}
+
+    #eses{background-color: rgb(255, 125, 222);
+         text-align: center;} 
+         #Sc{text-align: left;}
+
+     #titi{background-color: rgb(255, 125, 222);
+        text-align: center;} 
+         #Ti{text-align: left;}
+        
+     #vava{background-color: rgb(255, 125, 222);
+        text-align: center;} 
+         #V{text-align: left;}
+    
+     #crocro{background-color: rgb(255, 125, 222);
+        text-align: center;} 
+     #Cr{text-align: left;}
+    
+     #manman{background-color: rgb(255, 125, 222);
+        text-align: center;} 
+        #Mn{text-align: left;}
+
+        #coco{background-color: rgb(255, 125, 222);
+            text-align: center;}
+            #Co{text-align: left;}
+       
+      #niniq{background-color: rgb(255, 125, 222);
+            text-align: center;}
+            #Ni{text-align: left;}
+   
+    #cocobi{background-color: rgb(255, 125, 222);
+            text-align: center;}
+            #Cu{text-align: left;}
+   
+    #zizi{background-color: rgb(255, 125, 222);
+            text-align: center;}
+            #Zn{text-align: left;}
+
+
+    #gaga{background-color: rgb(126, 124, 99);
+            text-align: center;}
+            #Ga{text-align: left;}
+
+     #fefe{background-color: rgb(255, 125, 222);
+                text-align: center;}
+                #Fe{text-align: left;}
+
+    #gege{background-color: rgb(145, 255, 112);
+            text-align: center;}
+            #Ge{text-align: left;}
+
+  #arars{background-color: rgb(145, 255, 112);
+         text-align: center;}
+        #As{text-align: left;}
+
+    #sese{background-color: rgb(112, 255, 243);
+         text-align: center;}
+        #Se{text-align: left;}
+
+      #brobro{background-color: rgb(103, 174, 255);
+         text-align: center;}
+         #Br{text-align: left;}
+        
+     #cricri{background-color: rgb(255, 176, 125);
+        text-align: center;}
+            #Kr{text-align: left;}
+
+    #ruru{background-color: rgb(255, 245, 112 );
+         text-align: center;}
+         #Rb{text-align: left;}
+             
+    #momo{background-color: rgb(255, 125, 222);
+            text-align: center;}
+            #Mo{text-align: left;}
+
+     #esese{background-color: rgb(217, 255, 112);
+          text-align: center;}
+        #Sr{text-align: left;}
+
+     #yy{background-color: rgb(255, 125, 222);
+        text-align: center;}
+         #Y{text-align: left;}
+
+      #ninio{background-color: rgb(255, 125, 222);
+            text-align: center;}
+            #Nb{text-align: left;}
+
+     #zizir{background-color: rgb(255, 125, 222);
+         text-align: center;}
+             #Zr{text-align: left;}
+
+    #ninio{background-color: rgb(255, 125, 222);
+          text-align: center;}
+            #Nb{text-align: left;}
+        
+     #tete{background-color: rgb(255, 125, 222);
+        text-align: center;}
+         #Tc{text-align: left;}
+    
+    
+     #rurut{background-color: rgb(255, 125, 222);
+                text-align: center;}
+                #Ru{text-align: left;}
+     #roro{background-color: rgb(255, 125, 222);
+                text-align: center;}
+                #Rh{text-align: left;}
+
+     #papa{background-color: rgb(255, 125, 222);
+          text-align: center;}
+         #Pd{text-align: left;}
+
+    
+         #prata{background-color: rgb(255, 125, 222);
+            text-align: center;}
+           #Ag{text-align: left;}
+  
+  
+       #cacad{background-color: rgb(255, 125, 222);
+            text-align: center;}
+           #Cd{text-align: left;}
+  
+  
+           #indio{background-color: rgb(126, 124, 99);
+            text-align: center;}
+           #In{text-align: left;}
+  
+  
+          #estanho{background-color: rgb(126, 124, 99);
+            text-align: center;}
+           #Sn{text-align: left;}
+  
+  
+           #anan{background-color: rgb(145, 255, 112);
+            text-align: center;}
+           #Sb{text-align: left;}
+  
+  
+        #tetel{background-color: rgb(145, 255, 112);
+            text-align: center;}
+           #Te{text-align: left;}
+  
+  
+      #iodo{background-color: rgb(103, 174, 255);
+            text-align: center;}
+           #I{text-align: left;}
+  
+  
+         #xexe{background-color: rgb(255, 176, 125);
+            text-align: center;}
+           #Xe{text-align: left;}
+  
+  
+          #cece{background-color: rgb(255, 245, 112);
+            text-align: center;}
+           #Cs{text-align: left;}
+  
+  
+           #baba{background-color: rgb(217, 255, 112);
+            text-align: center;}
+           #Ba{text-align: left;}
+  
+  
+           #haha{background-color: rgb(255, 125, 222);
+            text-align: center;}
+           #Hf{text-align: left;}
+  
+  
+           #tantan{background-color: rgb(255, 125, 222);
+            text-align: center;}
+           #Ta{text-align: left;}
+
+           #tuntun{background-color: rgb(255, 125, 222);
+            text-align: center;}
+           #W{text-align: left;}
+
+           #rere{background-color: rgb(255, 125, 222);
+            text-align: center;}
+           #Re{text-align: left;}
+
+           #osos{background-color: rgb(255, 125, 222);
+            text-align: center;}
+           #Os{text-align: left;}
+
+           #plapla{background-color: rgb(255, 125, 222);
+            text-align: center;}
+           #Pt{text-align: left;}
+
+           #tuntun{background-color: rgb(255, 125, 222);
+            text-align: center;}
+           #W{text-align: left;}
+
+           #ouou{background-color: rgb(255, 125, 222);
+            text-align: center;}
+           #Au{text-align: left;}
+
+           #meme{background-color: rgb(255, 125, 222);
+            text-align: center;}
+           #Hg{text-align: left;}
+  
+           #tata{background-color: rgb(126, 124, 99);
+            text-align: center;}
+           #Tl{text-align: left;}
+
+           #set{ text-align: center;}
+
+           #iri{background-color: rgb(255, 125, 222);
+            text-align: center;}
+           #Ir{text-align: left;}
+
+           #chuchu{background-color: rgb(126, 124, 99);
+            text-align: center;}
+           #Pb{text-align: left;}
+
+           #bibi{background-color: rgb(126, 124, 99);
+            text-align: center;}
+           #Bi{text-align: left;}
+
+           #popol{background-color: rgb(145, 255, 112);
+            text-align: center;}
+           #Po{text-align: left;}
+
+           #asas{background-color: rgb( 103, 174, 255);
+            text-align: center;}
+           #At{text-align: left;}
+
+           #rara{background-color: rgb(255, 176, 125);
+            text-align: center;}
+           #Rn{text-align: left;}
+
+           #fra{background-color: rgb(255, 245, 112);
+            text-align: center;}
+           #Fr{text-align: left;}
+
+           #radio{background-color: rgb(217, 255, 112);
+            text-align: center;}
+           #Ra{text-align: left;}
+
+           #num{
+            text-align: center;}
+
+            #dudu{background-color:  rgb(255, 125, 222);
+                text-align: center;}
+               #Db{text-align: left;}
+
+             #sea{background-color:  rgb(255, 125, 222);
+            text-align: center;}
+               #Sg{text-align: left;}
+
+               #rut{background-color:  rgb(255, 125, 222);
+                text-align: center;}
+               #Rf{text-align: left;}
+
+            #bor{background-color:  rgb(255, 125, 222);
+             text-align: center;}
+                 #Bh{text-align: left;}
+
+             #has{background-color:  rgb(255, 125, 222);
+                 text-align: center;}
+                      #Hs{text-align: left;}
+
+             #mei{background-color: rgb(255, 125, 222);
+                  text-align: center;}
+                 #Mt{text-align: left;}
+
+         #dar{background-color: rgb(255, 125, 222);
+                 text-align: center;}
+                 #Ds{text-align: left}           
+                 
+            #roe{background-color: rgb(255, 125, 222);
+                    text-align: center;}
+                   #Rg{text-align: left;}
+
+            #cop{background-color: rgb(255, 125, 222);
+                text-align: center;}
+                   #Cn{text-align: left;}
+
+            #nih{background-color: rgb(126, 124, 99);
+                  text-align: center;}
+                   #Nh{text-align: left;}
+
+         #fle{background-color: rgb(126, 124, 99);
+            text-align: center;}
+             #Fl{text-align: left;}
+
+            #mos{background-color: rgb(126, 124, 99);
+                text-align: center;}
+                 #Mc{text-align: left;}
+
+         #liv{background-color: rgb(126, 124, 99);
+                text-align: center;}
+                 #Lv{text-align: left;}
+
+        #ten{background-color:  rgb( 103, 174, 255);
+                 text-align: center;}
+                 #Ts{text-align: left;}
+
+         #oga{background-color:  rgb(255, 176, 125);
+            text-align: center;}
+                 #Og{text-align: left;}
+
+         #lan{background-color:  rgb(158, 164, 255);
+                 text-align: center;}
+                     #La{text-align: left;}
+
+        #cer{background-color:  rgb(158, 164, 255);
+                 text-align: center;}
+                     #Ce{text-align: left;}
+
+         #pra{background-color:  rgb(158, 164, 255);
+                 text-align: center;}
+                      #Pr{text-align: left;}
+
+         #neo{background-color:  rgb(158, 164, 255);
+             text-align: center;}
+                      #Nd{text-align: left;}
+
+            #sam{background-color:  rgb(158, 164, 255);
+                text-align: center;}
+                    #Sm{text-align: left;}
+
+          #eur{background-color:  rgb(158, 164, 255);
+                 text-align: center;}
+                 #Eu{text-align: left;}
+
+        #pro{background-color:  rgb(158, 164, 255);
+             text-align: center;}
+                #Pm{text-align: left;}
+
+      #gad{background-color:  rgb(158, 164, 255);
+                    text-align: center;}
+                #Gd{text-align: left;}
+
+         #ter{background-color:  rgb(158, 164, 255);
+                    text-align: center;}
+                     #Tb{text-align: left;}
+
+        #dis{background-color:  rgb(158, 164, 255);
+             text-align: center;}
+                      #Dy{text-align: left;}
+
+          #hol{background-color:  rgb(158, 164, 255);
+                 text-align: center;}
+                              #Ho{text-align: left;}
+
+        #erb{background-color:  rgb(158, 164, 255);
+                  text-align: center;}
+                      #Er{text-align: left;}
+
+         #tul{background-color: rgb(158, 164, 255);
+                  text-align: center;}
+                  #Tm{text-align: left;}
+
+         #ite{background-color:  rgb(158, 164, 255);
+              text-align: center;}
+                   #Yb{text-align: left;}
+
+         #lut{background-color:  rgb(158, 164, 255);
+                text-align: center;}
+                  #Lu{text-align: left;}
+
+         #act{background-color:  rgb(255, 158, 195);
+             text-align: center;}
+             #Ac{text-align: left;}
+
+         #tor{background-color:  rgb(255, 158, 195);
+             text-align: center;}
+                #Th{text-align: left;}
+
+          #prot{background-color:  rgb(255, 158, 195);
+             text-align: center;}
+                   #Pa{text-align: left;}
+
+          #ur{background-color:  rgb(255, 158, 195);
+                 text-align: center;}
+                 #U{text-align: left;}
+
+          #net{background-color:  rgb(255, 158, 195);
+              text-align: center;}
+             #Np{text-align: left;}
+
+         #plu{background-color:  rgb(255, 158, 195);
+             text-align: center;}
+                #Pu{text-align: left;}
+
+         #ame{background-color:  rgb(255, 158, 195);
+              text-align: center;}
+                 #Am{text-align: left;}
+
+         #cur{background-color:  rgb(255, 158, 195);
+              text-align: center;}
+              #Cm{text-align: left;}
+
+         #ber{background-color:  rgb(255, 158, 195);
+             text-align: center;}
+                #Bk{text-align: left;}
+
+         #cal{background-color:  rgb(255, 158, 195);
+                 text-align: center;}
+                  #Cf{text-align: left;}
+
+          #ein{background-color:  rgb(255, 158, 195);
+              text-align: center;}
+             #Es{text-align: left;}
+
+             #fer{background-color:  rgb(255, 158, 195);
+                text-align: center;}
+                #Fm{text-align: left;}
+
+            #men{background-color:  rgb(255, 158, 195);
+                  text-align: center;}
+                    #Md{text-align: left;}
+
+           #nob{background-color:  rgb(255, 158, 195);
+                  text-align: center;}
+                 #No{text-align: left;}
+
+             #lau{background-color:  rgb(255, 158, 195);
+                text-align: center;}
+                 #Lr{text-align: left;}
+
+                 .quadradosemimetais{
+                   height: 20px;
+                     width: 20px;
+                    margin-right: 6px;
+                    border: 1px solid black;
+                    background-color: rgb(126, 124, 99);
+                }
+                 .caixa{
+                    display:grid;
+                 }
+
+                .quadradometaisalcalinos{
+                     height: 20px;
+                     width: 20px;
+                    margin-right: 6px;
+                    border: 1px solid black;
+                    background-color:rgb(255, 245, 112);
+                }
+
+                .quadradoametais{
+                     height: 20px;
+                     width: 20px;
+                    margin-right: 6px;
+                    border: 1px solid black;
+                    background-color: rgb(119, 255, 0);
+                }
+            
+            
+                 .quadradometaisalcalino-terrosos{
+                     height: 20px;
+                     width: 20px;
+                    margin-right: 6px;
+                    border: 1px solid black;
+                    background-color: rgb(217, 255, 112);
+            }
+
+                .quadradometaisdetransição{
+                    height: 20px;
+                     width: 20px;
+                    margin-right: 6px;
+                    border: 1px solid black;
+                    background-color: rgb(255, 125, 222);
+
+                }
+
+                .quadradohalogênios{
+                    height: 20px;
+                     width: 20px;
+                    margin-right: 6px;
+                    border: 1px solid black;
+                    background-color:  rgb( 103, 174, 255);
+                }
+
+                .quadradogasesnobres{
+                     height: 20px;
+                     width: 20px;
+                    margin-right: 6px;
+                    border: 1px solid black;
+                    background-color:   rgb(255, 176, 125);
+                }
+
+                   .quadradoactinideos{
+                     height: 20px;
+                     width: 20px;
+                    margin-right: 6px;
+                    border: 1px solid black;
+                    background-color: rgb(255, 158, 195);
+                   }
+            
+            
+                .quadradolantenideos{
+                     height: 20px;
+                     width: 20px;
+                    margin-right: 6px;
+                    border: 1px solid black;
+                    background-color:rgb(158, 164, 255);
+                   }
+                
+
+                
+  
+
+                      
+
+                 
+        
+              
+          
+
+
+
+
+           
+  
+  
+          
+    
+    
+
+
+      
+   
